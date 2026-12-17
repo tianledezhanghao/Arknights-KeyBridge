@@ -1,0 +1,5 @@
+build/
+.DS_Store
+
+# Local research and input traces
+/Experiments/
